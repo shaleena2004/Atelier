@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment variables
+.env
+.env.local
+.env.production
+backend/.env
+frontend/.env
+
+# Build outputs
+frontend/dist/
+dist/
+
+# Logs & uploads
+*.log
+npm-debug.log*
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
